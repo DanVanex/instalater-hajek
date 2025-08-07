@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instalatér Ivo Hájek – Brno</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #004b9b;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #0066cc;
+      text-align: center;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: bold;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #ffdd57;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    h2 {
+      color: #004b9b;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    li img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    form {
+      max-width: 400px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    input, textarea {
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #004b9b;
+      color: white;
+      border: none;
+      padding: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #003570;
+    }
+    .contact-map {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: space-between;
+    }
+    .map, .contact {
+      flex: 1;
+      min-width: 300px;
+    }
+    iframe {
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #f0f0f0;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Instalatér Ivo Hájek</h1>
+  <p>Spolehlivé instalatérské služby v Brně a okolí</p>
+</header>
+
+<nav>
+  <a href="#sluzby">Služby</a>
+  <a href="#kontakt">Kontakt</a>
+  <a href="#mapa">Mapa</a>
+</nav>
+
+<section id="sluzby">
+  <h2>Naše služby</h2>
+  <ul>
+    <li>
+      <img src="https://via.placeholder.com/80?text=Voda" alt="Vodovod">
+      Instalace a opravy vodovodních rozvodů
+    </li>
+    <li>
+      <img src="https://via.placeholder.com/80?text=Sanita" alt="Sanita">
+      Montáž sanitární techniky
+    </li>
+    <li>
+      <img src="https://via.placeholder.com/80?text=Havarie" alt="Havárie">
+      Havárie – pohotovost
+    </li>
+    <li>
+      <img src="https://via.placeholder.com/80?text=Koupelna" alt="Koupelna">
+      Rekonstrukce koupelen
+    </li>
+    <li>
+      <img src="https://via.placeholder.com/80?text=Radiator" alt="Radiátor">
+      Výměna radiátorů a ventilů
+    </li>
+  </ul>
+</section>
+
+<section id="kontakt" class="contact-map">
+  <div class="contact">
+    <h2>Kontaktujte nás</h2>
+    <p><strong>📞</strong> +420 604 732 815</p>
+    <p><strong>📧</strong> <a href="mailto:ivo.hajek@centrum.cz">ivo.hajek@centrum.cz</a></p>
+    <form>
+      <input type="text" placeholder="Vaše jméno" required>
+      <input type="email" placeholder="Váš email" required>
+      <textarea rows="4" placeholder="Zpráva..." required></textarea>
+      <button type="submit">Odeslat</button>
+    </form>
+  </div>
+  <div class="map" id="mapa">
+    <h2>Kde nás najdete</h2>
+    <iframe
+      src="https://www.google.com/maps?q=Brno&output=embed"
+      width="100%"
+      height="300"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Ivo Hájek – Instalatér Brno
+</footer>
+
+</body>
+</html>
